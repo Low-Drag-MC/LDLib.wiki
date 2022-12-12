@@ -26,3 +26,5 @@ No surprise, you'll see the follow case.
 
 1. ToolBox: Contains all the available UI widgets(components).
 2. Root Widget: The whole project has one and only one root widget, which is created by the system and you cannot delete it.
+
+
