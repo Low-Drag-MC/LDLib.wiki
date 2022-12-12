@@ -17,7 +17,7 @@ Press `ctrl` to multi-select / cancle-select widget.
 2. Anyway, you could also modify size by a configurator.
 
 ## 5. Add a Widget
-All widgets (except the Root) need to be added to a `fater (parent)` widget that accepts it, and we call such `fater (parent)` widget as `Group Type` widget (e.g. `Group`, `Tab Group`, `Scrollable Group`).
+All widgets (except the Root) need to be added to a `father (parent)` widget that accepts it, and we call such `father (parent)` widget as `Group Type` widget (e.g. `Group`, `Tab Group`, `Scrollable Group`).
  
 ![image](https://user-images.githubusercontent.com/18493855/207111943-d6e4c404-f2e7-4c1d-ac5f-5889581dc4c8.png)
 1. You can find all available widgets in the toolbox.
