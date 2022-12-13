@@ -5,9 +5,10 @@
   
   - [Tutorial 1: Start](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-1:-Start)
   - [Tutorial 2: Basic Interaction](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-2:-Basic-Interaction)
-  - [Tutorial 3-1: Resources Textures](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-3~1:-Resources-Textures)
-  - [Tutorial 3-2: Resources Colors](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-3~2:-Resources-Colors)
-  - [Tutorial 3-3: Resources Entries](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-3~3:-Resources-Entries)
+  - Tutorial 3: Resources
+    + [Resources Textures](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-3~1:-Resources-Textures)
+    + [Resources Colors](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-3~2:-Resources-Colors)
+    + [Resources Entries](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-3~3:-Resources-Entries)
 
 </details>
 <details>
