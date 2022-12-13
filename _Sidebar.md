@@ -1,18 +1,18 @@
 # LDLib
 ### 1. [Home](https://github.com/Low-Drag-MC/LDLib/wiki)
 <details>
-  <summary>UI Editor</summary>
+  <summary>UI Editor Basic Tutorial</summary>
   
-  - [Create a Multiblock](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Creating-a-Multiblock-Structure)
-  - [Create a Multiblock (new)](https://github.com/Themporal/Multiblocked/wiki/Multiblock-Structure-Pattern)
-  - [Renderer](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Renderer)
-    + [Emissive Texture and Custom Layer](https://github.com/Low-Drag-MC/Multiblocked/wiki/Emissive-Texture-and-Custom-Layer)
-    + [Animation Models (Geckolib)](https://github.com/Low-Drag-MC/Multiblocked/wiki/Animation-Models-(Geckolib))
-  - [RecipeMap](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-RecipeMap)
-    + [Creating Recipes with Datapack](https://github.com/Low-Drag-MC/Multiblocked/wiki/Creating-recipes-with-datapack)
-  - [Pattern](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Pattern)
-  - [Pattern (new)](https://github.com/Themporal/Multiblocked/wiki/Multiblock-Structure-Pattern)
-  - [Gregtech Slice Extension](https://github.com/Themporal/Multiblocked/wiki/Multiblock-Gregtech-Slice-Extension)
-  - [Localization](https://github.com/Low-Drag-MC/Multiblocked/wiki/Localization)
+  - [Tutorial 1: Start](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-1:-Start)
+  - [Tutorial 2: Basic Interaction](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-2:-Basic-Interaction)
+  - [Tutorial 3-1: Resources Textures](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-3~1:-Resources-Textures)
+  - [Tutorial 3-2: Resources Colors](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-3~2:-Resources-Colors)
+  - [Tutorial 3-3: Resources Entries](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-3~3:-Resources-Entries)
+
+</details>
+<details>
+  <summary>UI Editor Advanced Tutorial</summary>
+  
+  - [Tutorial 1: Start](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-1:-Start)
 
 </details>
