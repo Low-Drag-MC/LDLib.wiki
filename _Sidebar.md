@@ -14,6 +14,8 @@
 <details>
   <summary>UI Editor Advanced Tutorial</summary>
   
-  - [Advanced Tutorial 1: Group](https://github.com/Low-Drag-MC/LDLib/wiki/Advanced-Tutorial-1:-Group)
+  - [Advanced Tutorial 1: Group Widget](https://github.com/Low-Drag-MC/LDLib/wiki/Advanced-Tutorial-1:-Group)
+  - [Advanced Tutorial 2: Container Widget](https://github.com/Low-Drag-MC/LDLib/wiki/Advanced-Tutorial-2:-Container-Widget)
+  - [Advanced Tutorial 3: Custom Widget](https://github.com/Low-Drag-MC/LDLib/wiki/Advanced-Tutorial-3:-Custom-Widget)
 
 </details>
