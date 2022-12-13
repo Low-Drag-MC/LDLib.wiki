@@ -13,6 +13,6 @@
 <details>
   <summary>UI Editor Advanced Tutorial</summary>
   
-  - [Tutorial 1: Start](https://github.com/Low-Drag-MC/LDLib/wiki/UI-Editor-Tutorial-1:-Start)
+  - [Advanced Tutorial 1: Group](https://github.com/Low-Drag-MC/LDLib/wiki/Advanced-Tutorial-1:-Group)
 
 </details>
